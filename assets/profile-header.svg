@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-labelledby="title desc">
+  <title id="title">Gabriel Scarpeta Gama</title>
+  <desc id="desc">C# e ASP.NET Core. Interfaces web, APIs e dados.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#11152b"/><stop offset="1" stop-color="#25224a"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#a18bff"/><stop offset="1" stop-color="#6cead3"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#bbaeff" opacity=".25"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="958" height="284" rx="20"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .typing { animation: type-in 1.45s steps(30, end) .15s both; }
+        @keyframes type-in {
+          from { clip-path: inset(0 100% 0 0); }
+          to { clip-path: inset(0 0 0 0); }
+        }
+        .cursor { animation: blink .8s step-end 3; }
+        @keyframes blink { 50% { opacity: 0; } }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="284" rx="20" fill="url(#surface)" stroke="#686296"/>
+  <g clip-path="url(#panel)">
+    <path d="M770 0h190v286H622z" fill="url(#dots)"/>
+    <path d="M804 -24 650 304M884 -24 730 304M964 -24 810 304" stroke="#bbaeff" stroke-opacity=".25"/>
+    <circle cx="860" cy="153" r="68" fill="#1b1a39" stroke="#7667bf"/>
+    <path d="m844 128-27 25 27 25m32-50 27 25-27 25" fill="none" stroke="#bbaeff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m869 122-18 62" stroke="#6cead3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M48 77H912" stroke="#514a77"/>
+    <rect x="48" y="237" width="96" height="4" rx="2" fill="url(#accent)"/>
+  </g>
+  <g font-family="monospace">
+    <circle cx="55" cy="45" r="5" fill="#bbaeff"/>
+    <circle cx="73" cy="45" r="5" fill="#8573c8"/>
+    <circle cx="91" cy="45" r="5" fill="#6cead3"/>
+    <text x="117" y="51" fill="#d6cef9" font-size="19">~/gascarpeta</text>
+  </g>
+  <text x="48" y="150" fill="#f7f5ff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Gabriel Scarpeta Gama</text>
+  <g class="typing" font-family="monospace" font-size="25">
+    <text x="50" y="202" fill="#6cead3">&gt;</text>
+    <text x="76" y="202" fill="#d6cef9">C# / .NET · Web do front ao back</text>
+    <rect class="cursor" x="574" y="183" width="3" height="22" rx="1" fill="#6cead3"/>
+  </g>
+</svg>
