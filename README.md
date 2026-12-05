@@ -36,8 +36,7 @@ Os dois projetos incluem **interface web, API, banco de dados, Docker Compose e 
 
 ## Atividade no GitHub
 
-<p align="center">
-  <a href="https://github.com/gascarpeta#contribution-activity">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=gascarpeta&amp;bg_color=15162c&amp;title_color=e7e0ff&amp;color=d6cef9&amp;line=aa93ff&amp;point=6cead3&amp;hide_border=true&amp;custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" alt="Gráfico de contribuições recentes de gascarpeta" />
-  </a>
+<p>
+  <a href="https://github.com/gascarpeta?tab=followers"><img alt="Seguidores no GitHub" src="https://img.shields.io/github/followers/gascarpeta?label=Seguidores&amp;style=for-the-badge&amp;color=5C46AF&amp;logo=github" /></a>
+  <a href="https://github.com/gascarpeta#contribution-activity"><img alt="Ver gráfico e histórico de contribuições no GitHub" src="https://img.shields.io/badge/Ver%20contribui%C3%A7%C3%B5es-146A60?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
