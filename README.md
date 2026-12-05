@@ -6,8 +6,8 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Me
 
 | Projeto | O que você pode explorar |
 | --- | --- |
-| **Fluxo Claro** | Controle de caixa em BRL com extrato por período e estornos que preservam o lançamento original. |
-| **Estoque Reserva** | Reserva de produtos com confirmação e cancelamento. O banco protege o saldo quando pedidos chegam ao mesmo tempo. |
+| **[Fluxo Claro](https://github.com/gascarpeta/fluxo-claro)** | Controle de caixa em BRL com extrato por período e estornos que preservam o lançamento original. |
+| **[Estoque Reserva](https://github.com/gascarpeta/estoque-reserva)** | Reserva de produtos com confirmação e cancelamento. O banco protege o saldo quando pedidos chegam ao mesmo tempo. |
 
 Os dois projetos usam PostgreSQL e Docker Compose. Os READMEs explicam como rodar cada fluxo e onde estão as regras que garantem a consistência dos dados.
 
