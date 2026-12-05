@@ -1,27 +1,16 @@
-![Gabriel Scarpeta Gama — Software Engineering & Development](./assets/banner.svg)
+# Gabriel Scarpeta Gama
 
-## About
+Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Meu foco é back-end com **C# e ASP.NET Core**, com interfaces em **HTML, CSS e JavaScript** para colocar as regras de negócio nas mãos de quem usa o sistema.
 
-Software Engineering student and developer focused on backend development, software architecture and business process automation.
+## Projetos em destaque
 
-My goal is to build reliable, maintainable software that solves real business problems, with an emphasis on code quality and continuous improvement.
+| Projeto | O que você pode explorar |
+| --- | --- |
+| **Fluxo Claro** | Controle de caixa em BRL com extrato por período e estornos que preservam o lançamento original. |
+| **Estoque Reserva** | Reserva de produtos com confirmação e cancelamento. O banco protege o saldo quando pedidos chegam ao mesmo tempo. |
 
-## Technical stack
+Os dois projetos usam PostgreSQL e Docker Compose. Os READMEs explicam como rodar cada fluxo e onde estão as regras que garantem a consistência dos dados.
 
-| Domain | Technologies |
-| :--- | :--- |
-| Backend development | C# · .NET |
-| Databases | MySQL |
-| Workflow automation | n8n |
-| Version control | Git · GitHub |
+## O que me interessa
 
-## Engineering interests
-
-- Software architecture and design patterns
-- Backend development and REST APIs
-- Software quality, maintainability and scalability
-- Business process automation and systems integration
-
----
-
-*Engineering solutions with purpose, reliability and efficiency.*
+Gosto de entender como o software se comporta quando uma operação é repetida, falha no meio ou chega ao mesmo tempo que outra. Estudo arquitetura de software, APIs REST e automação de processos com n8n. Também trabalho com MySQL.
