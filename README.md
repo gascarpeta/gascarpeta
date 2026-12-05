@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-gabriel-scarpeta.vercel.app/"><img alt="Abrir portfólio de Gabriel Scarpeta" src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20site-303030?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/gabrielscarpeta/"><img alt="LinkedIn de Gabriel Scarpeta" src="https://img.shields.io/badge/LinkedIn-Gabriel%20Scarpeta-5C46AF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="#projetos-em-destaque"><img alt="Ir para os projetos em destaque" src="https://img.shields.io/badge/Ver%20projetos-146A60?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
