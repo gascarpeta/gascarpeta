@@ -25,6 +25,14 @@ Também exploro automação de processos com **n8n**.
 
 ## Projetos em destaque
 
+### [Central de Chamados](https://github.com/gascarpeta/central-chamados/tree/feature/central-de-chamados) · Atendimento N1, N2 e N3
+
+Aplicação web em C# e ASP.NET Core para abrir chamados, acompanhar filas e registrar o escalonamento e a conclusão. A ficha lateral mostra o nível atual e o histórico. O SQLite grava cada transição junto com seu evento.
+
+### [Clima por Cidade](https://github.com/gascarpeta/clima-cidade/tree/feature/painel-clima) · Previsão meteorológica
+
+Painel em ASP.NET Core que consulta a Open-Meteo por HTTP, distingue cidades homônimas e exibe o tempo atual e a previsão de sete dias. Inclui cache, recuperação de falhas e testes com provedor simulado.
+
 ### [Fluxo Claro](https://github.com/gascarpeta/fluxo-claro) · Controle de caixa
 
 Acompanhe entradas, saídas e saldo em BRL por período. Cada estorno gera uma movimentação que compensa o valor e preserva o lançamento original no extrato.
@@ -33,7 +41,7 @@ Acompanhe entradas, saídas e saldo em BRL por período. Cada estorno gera uma m
 
 Reserve produtos, confirme a baixa ou cancele para devolver o saldo. O PostgreSQL impede que duas reservas simultâneas consumam as mesmas unidades.
 
-Os dois projetos incluem **interface web, API, banco de dados, Docker Compose e testes de integração**. Cada repositório documenta os fluxos e as regras de negócio.
+Fluxo Claro e Estoque Reserva incluem **interface web, API, PostgreSQL, Docker Compose e testes de integração**. Cada repositório documenta seus fluxos e regras de negócio.
 
 ## Atividade no GitHub
 
