@@ -25,9 +25,9 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Tr
 
 ## Projetos em destaque
 
-### InfraRede · Cadastro de estações para a CIRT
+### [Coleta de Infraestrutura de Redes de Telecom (CIRT)](https://github.com/gascarpeta/coleta-infraestrutura-redes-telecom/tree/feature/filtros-estacoes) · Cadastro de rede
 
-Protótipo em **C# e Blazor (.NET 10)** para cadastrar e consultar estações de telecomunicações. Inclui busca, filtros, ordenação e validação de coordenadas e identificações. A demonstração usa dados fictícios.
+Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
 
 ### [Central de Chamados](https://github.com/gascarpeta/central-chamados/tree/feature/central-de-chamados) · Atendimento N1, N2 e N3
 
