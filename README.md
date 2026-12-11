@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Meu foco é escrever as regras de negócio em **C# e ASP.NET Core** e criar as interfaces em **HTML, CSS e JavaScript**. Gosto de testar o que acontece quando um envio se repete ou quando duas operações disputam o mesmo dado.
+Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Trabalho com **C# e ASP.NET Core** no servidor e **HTML, CSS e JavaScript** nas interfaces, com atenção a UI e UX. Integro sistemas via APIs REST e automatizo rotinas com n8n. Minha experiência em telecomunicações inclui suporte técnico e documentação de redes.
 
 ## Stack
 
@@ -21,7 +21,7 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Me
 | **Banco de dados** | ![PostgreSQL e MySQL](https://skillicons.dev/icons?i=postgres,mysql&theme=dark) |
 | **Ferramentas** | ![Docker, Git e GitHub Actions](https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark) |
 
-Também exploro automação de processos com **n8n**.
+**Integrações e automação** · APIs REST, HTTP, JSON e n8n.
 
 ## Projetos em destaque
 
@@ -42,6 +42,8 @@ Acompanhe entradas, saídas e saldo em BRL por período. Cada estorno gera uma m
 Reserve produtos, confirme a baixa ou cancele para devolver o saldo. O PostgreSQL impede que duas reservas simultâneas consumam as mesmas unidades.
 
 Fluxo Claro e Estoque Reserva incluem **interface web, API, PostgreSQL, Docker Compose e testes de integração**. Cada repositório documenta seus fluxos e regras de negócio.
+
+Além do código, você pode ver o [portfólio profissional](https://portfolio-gabriel-scarpeta.vercel.app/) e meu [perfil de freelancer na Workana](https://www.workana.com/freelancer/0da38b47a15e9695c05d085176d1e383).
 
 ## Atividade no GitHub
 
