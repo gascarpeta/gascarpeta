@@ -25,6 +25,10 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Tr
 
 ## Projetos em destaque
 
+### InfraRede · Cadastro de estações para a CIRT
+
+Protótipo em **C# e Blazor (.NET 10)** para cadastrar e consultar estações de telecomunicações. Inclui busca, filtros, ordenação e validação de coordenadas e identificações. A demonstração usa dados fictícios.
+
 ### [Central de Chamados](https://github.com/gascarpeta/central-chamados/tree/feature/central-de-chamados) · Atendimento N1, N2 e N3
 
 Aplicação web em C# e ASP.NET Core para abrir chamados, acompanhar filas e registrar o escalonamento e a conclusão. A ficha lateral mostra o nível atual e o histórico. O SQLite grava cada transição junto com seu evento.
