@@ -35,23 +35,9 @@ Sistema web em **Node.js e PostgreSQL** para gestão interna de demandas de enge
 
 Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
 
-### [Central de Chamados](https://github.com/gascarpeta/central-chamados/tree/feature/central-de-chamados) · Atendimento N1, N2 e N3
-
-Aplicação web em C# e ASP.NET Core para abrir chamados, acompanhar filas e registrar o escalonamento e a conclusão. A ficha lateral mostra o nível atual e o histórico. O SQLite grava cada transição junto com seu evento.
-
 ### [Clima por Cidade](https://github.com/gascarpeta/clima-cidade/tree/feature/painel-clima) · Previsão meteorológica
 
 Painel em ASP.NET Core que consulta a Open-Meteo por HTTP, distingue cidades homônimas e exibe o tempo atual e a previsão de sete dias. Inclui cache, recuperação de falhas e testes com provedor simulado.
-
-### [Fluxo Claro](https://github.com/gascarpeta/fluxo-claro) · Controle de caixa
-
-Acompanhe entradas, saídas e saldo em BRL por período. Cada estorno gera uma movimentação que compensa o valor e preserva o lançamento original no extrato.
-
-### [Estoque Reserva](https://github.com/gascarpeta/estoque-reserva) · Reservas de estoque
-
-Reserve produtos, confirme a baixa ou cancele para devolver o saldo. O PostgreSQL impede que duas reservas simultâneas consumam as mesmas unidades.
-
-Fluxo Claro e Estoque Reserva incluem **interface web, API, PostgreSQL, Docker Compose e testes de integração**. Cada repositório documenta seus fluxos e regras de negócio.
 
 Além do código, você pode ver o [portfólio profissional](https://portfolio-gabriel-scarpeta.vercel.app/) e meu [perfil de freelancer na Workana](https://www.workana.com/freelancer/0da38b47a15e9695c05d085176d1e383).
 
