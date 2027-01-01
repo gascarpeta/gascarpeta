@@ -25,6 +25,12 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Tr
 
 ## Projetos em destaque
 
+### [Sistema de Gerenciamento de Demandas — Engenharia](https://github.com/gascarpeta/gestao-demandas-engenharia)
+
+Sistema web em **Node.js e PostgreSQL** para gestão interna de demandas de engenharia. Distribui tarefas automaticamente por nível e perfil, organiza a agenda da equipe e registra reagendamentos, anotações e indicadores. O banco impede demandas abertas duplicadas, e o controle de concorrência evita que edições simultâneas se sobrescrevam.
+
+[Ver demonstração com dados fictícios](https://gestao-demandas-engenharia.vercel.app/)
+
 ### [Coleta de Infraestrutura de Redes de Telecom (CIRT)](https://github.com/gascarpeta/coleta-infraestrutura-redes-telecom/tree/feature/filtros-estacoes) · Cadastro de rede
 
 Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
