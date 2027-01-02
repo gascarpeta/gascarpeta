@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="42" viewBox="0 0 154 42" role="img" aria-label="Ver projetos">
+  <rect x="1" y="1" width="152" height="40" rx="20" fill="#222222" stroke="#333333"/>
+  <g transform="translate(14 12)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m8 10-2 2 2 2m6-4 2 2-2 2"/></g>
+  <text x="42" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Ver projetos</text>
+</svg>

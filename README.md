@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-gabriel-scarpeta.vercel.app/"><img alt="Abrir portfólio de Gabriel Scarpeta" src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20site-303030?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/gabrielscarpeta/"><img alt="LinkedIn de Gabriel Scarpeta" src="https://img.shields.io/badge/LinkedIn-Gabriel%20Scarpeta-5C46AF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="#projetos-em-destaque"><img alt="Ir para os projetos em destaque" src="https://img.shields.io/badge/Ver%20projetos-146A60?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://portfolio-gabriel-scarpeta.vercel.app/"><img alt="Abrir portfólio de Gabriel Scarpeta" src="./assets/button-portfolio.svg" width="142" /></a>
+  <a href="https://www.linkedin.com/in/gabrielscarpeta/"><img alt="LinkedIn de Gabriel Scarpeta" src="./assets/button-linkedin.svg" width="126" /></a>
+  <a href="#projetos-em-destaque"><img alt="Ir para os projetos em destaque" src="./assets/button-projects.svg" width="154" /></a>
 </p>
 
 ## Sobre mim
@@ -49,6 +49,6 @@ Além do código, você pode ver o [portfólio profissional](https://portfolio-g
 ## Atividade no GitHub
 
 <p>
-  <a href="https://github.com/gascarpeta?tab=followers"><img alt="Seguidores no GitHub" src="https://img.shields.io/github/followers/gascarpeta?label=Seguidores&amp;style=for-the-badge&amp;color=5C46AF&amp;logo=github" /></a>
-  <a href="https://github.com/gascarpeta#js-contribution-activity-description"><img alt="Ver gráfico e histórico de contribuições no GitHub" src="https://img.shields.io/badge/Ver%20contribui%C3%A7%C3%B5es-146A60?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://github.com/gascarpeta?tab=followers"><img alt="Seguidores no GitHub" src="https://img.shields.io/github/followers/gascarpeta?label=Seguidores&amp;style=for-the-badge&amp;color=19733E&amp;logo=github" /></a>
+  <a href="https://github.com/gascarpeta#js-contribution-activity-description"><img alt="Ver gráfico e histórico de contribuições no GitHub" src="https://img.shields.io/badge/Ver%20contribui%C3%A7%C3%B5es-19733E?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
