@@ -29,18 +29,20 @@ Estudo Engenharia de Software e desenvolvo aplicações web de ponta a ponta. Tr
 
 Sistema web em **Node.js e PostgreSQL** para gestão interna de demandas de engenharia. Distribui tarefas automaticamente por nível e perfil, organiza a agenda da equipe e registra reagendamentos, anotações e indicadores. O banco impede demandas abertas duplicadas, e o controle de concorrência evita que edições simultâneas se sobrescrevam.
 
-[Ver demonstração com dados fictícios](https://gestao-demandas-engenharia.vercel.app/)
+**[Acessar demonstração online](https://gestao-demandas-engenharia.vercel.app/)** · dados fictícios
 
 ### [Coleta de Infraestrutura de Redes de Telecom (CIRT)](https://github.com/gascarpeta/coleta-infraestrutura-redes-telecom/tree/feature/filtros-estacoes) · Cadastro de rede
 
 Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
 
-[Ver demonstração com dados fictícios](https://infrarede-eta.vercel.app/)
+**[Acessar demonstração online](https://infrarede-demo.vercel.app/)** · dados fictícios, somente consulta · código-fonte privado
 
 
 ### [Clima por Cidade](https://github.com/gascarpeta/clima-cidade/tree/feature/painel-clima) · Previsão meteorológica
 
 Painel em ASP.NET Core que consulta a Open-Meteo por HTTP, distingue cidades homônimas e exibe o tempo atual e a previsão de sete dias. Inclui cache, recuperação de falhas e testes com provedor simulado.
+
+**[Acessar demonstração online](https://clima-cidade-three.vercel.app/)**
 
 Além do código, você pode ver o [portfólio profissional](https://portfolio-gabriel-scarpeta.vercel.app/) e meu [perfil de freelancer na Workana](https://www.workana.com/freelancer/0da38b47a15e9695c05d085176d1e383).
 
