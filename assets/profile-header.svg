@@ -8,6 +8,14 @@
       <stop offset="1" stop-color="#19733E" stop-opacity=".52"/>
     </linearGradient>
     <clipPath id="panel"><rect x="1" y="1" width="958" height="284" rx="20"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .typing { animation: type-in 1.45s steps(30, end) .15s both; }
+        @keyframes type-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+        .cursor { animation: blink .8s step-end 3; }
+        @keyframes blink { 50% { opacity: 0; } }
+      }
+    </style>
   </defs>
   <rect x="1" y="1" width="958" height="284" rx="20" fill="#080808"/>
   <rect x="1" y="1" width="958" height="284" rx="20" fill="url(#surface)" stroke="#222222" stroke-width="2"/>
@@ -27,9 +35,9 @@
     <text x="74" y="50" fill="#B3B3B3" font-size="19">~/gascarpeta</text>
   </g>
   <text x="48" y="151" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Gabriel Scarpeta Gama</text>
-  <g font-family="monospace" font-size="25">
+  <g class="typing" font-family="monospace" font-size="25">
     <text x="49" y="202" fill="#4BAA74">&gt;</text>
     <text x="76" y="202" fill="#B3B3B3">C# / .NET · Web do front ao back</text>
-    <rect x="574" y="181" width="3" height="23" rx="1.5" fill="#19733E"/>
+    <rect class="cursor" x="574" y="181" width="3" height="23" rx="1.5" fill="#19733E"/>
   </g>
 </svg>
