@@ -34,6 +34,8 @@ Sistema web em **Node.js e PostgreSQL** para gestão interna de demandas de enge
 ### [Coleta de Infraestrutura de Redes de Telecom (CIRT)](https://github.com/gascarpeta/coleta-infraestrutura-redes-telecom/tree/feature/filtros-estacoes) · Cadastro de rede
 
 Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
+[Ver demonstração com dados fictícios]([https://gestao-demandas-engenharia.vercel.app/)](https://infrarede-eta.vercel.app/)
+
 
 ### [Clima por Cidade](https://github.com/gascarpeta/clima-cidade/tree/feature/painel-clima) · Previsão meteorológica
 
