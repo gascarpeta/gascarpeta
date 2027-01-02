@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Gabriel Scarpeta Gama — C# / .NET · Web do front ao back" />
+  <img src="./assets/profile-header-green-v2.svg" width="100%" alt="Gabriel Scarpeta Gama — C# / .NET · Web do front ao back" />
 </p>
 
 <p align="center">
