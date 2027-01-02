@@ -35,7 +35,7 @@ Sistema web em **Node.js e PostgreSQL** para gestão interna de demandas de enge
 
 Demonstração web em **C# e Blazor (.NET 10)** que adapta o formulário CIRT à web. O cadastro de estações tem busca, filtros, ordenação e validação de coordenadas e identificações. As abas de definições e enlaces mostram a estrutura da coleta com dados fictícios.
 
-[Ver demonstração com dados fictícios]([https://gestao-demandas-engenharia.vercel.app/)
+[Ver demonstração com dados fictícios](https://infrarede-eta.vercel.app/)
 
 
 ### [Clima por Cidade](https://github.com/gascarpeta/clima-cidade/tree/feature/painel-clima) · Previsão meteorológica
